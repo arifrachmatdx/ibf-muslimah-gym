@@ -1,0 +1,1056 @@
+@extends('front.layouts.app')
+
+@section('content')
+<!-- start slider -->
+        <section class="p-0 bg-dark-gray">
+            <article class="content">
+                <div id="gym-and-fitness-slider_wrapper" class="rev_slider_wrapper fullscreen-container">
+                    <!-- the ID here will be used in the JavaScript below to initialize the slider -->
+                    <div id="gym-and-fitness-slider" class="rev_slider fullscreenbanner" data-version="5.4.5" >
+                        <!-- Begin slides list -->
+                        <ul>
+                            <!-- Slide one -->
+                            <li id="rs-gym-and-fitness-01" data-index="rs-gym-and-fitness-01" data-transition="fade" data-slotamount="default" data-hideafterloop="0" data-hideslideonmobile="off"  data-easein="default" data-easeout="default" data-masterspeed="default"  data-rotate="0"  data-fstransition="fade" data-fsmasterspeed="100" data-fsslotamount="2" data-saveperformance="off"  data-title="Slide" data-param1="" data-param2="" data-param3="" data-param4="" data-param5="" data-param6="" data-param7="" data-param8="" data-param9="" data-param10='{"revslider-weather-addon":{"type":"name","name":"Cologne","woeid":"667931","unit":"c"}}' data-description="">
+                                <!-- slide background image -->
+                                <img src="{{ asset('images/ibf/hero-workout-flatlay.png') }}" alt="IBF Workout" data-bgposition="center right" data-bgfit="cover" data-bgrepeat="no-repeat" data-duration="2500" data-ease="Power3.easeInOut" class="rev-slidebg" data-no-retina>
+                                <!-- start main row -->
+                                <div id="rrzm_638" class="rev_row_zone rev_row_zone_middle">
+                                    <!-- start row -->
+                                    <div class="tp-caption row" 
+                                         id="slide-01-layer-01" 
+                                         data-x="['left','left','left','center']" data-hoffset="['0','0','0','0']" 
+                                         data-y="['middle','middle','middle','middle']" data-voffset="['0','0','0','0']" 
+                                         data-width="none"
+                                         data-height="100vh"
+                                         data-type="row" 
+                                         data-columnbreak="2"
+                                         data-responsive_offset="on" 
+                                         data-responsive="on"
+                                         data-frames='[{"delay":"500","speed":"300","frame":"0","from":"opacity:0;","to":"o:1;","ease":"Power3.easeInOut"},{"delay":"wait","speed":300,"frame":"999","to":"opacity:0;","ease":"Power3.easeInOut"}]'
+                                         data-textAlign="['inherit','inherit','inherit','inherit']"
+                                         data-paddingtop="[0,0,0,0]"
+                                         data-paddingright="[0,0,0,0]"
+                                         data-paddingbottom="[0,0,0,0]"
+                                         data-paddingleft="[0,0,0,0]"
+                                         data-margintop="[0,0,0,0]"
+                                         data-marginright="[0,0,0,0]"
+                                         data-marginbottom="[0,0,0,0]"
+                                         data-marginleft="[0,0,0,0]"
+                                         data-basealign="slide"
+                                         style="transform-style: inherit !important;"
+                                         >
+                                        <!-- start colum -->
+                                        <div class="tp-caption d-flex justify-content-center flex-column left-col" 
+                                             id="slide-01-layer-02" 
+                                             data-x="['left','left','left','center']" data-hoffset="['0','0','0','0']" 
+                                             data-y="['middle','middle','middle','middle']" data-voffset="['0','0','0','0']"  
+                                             data-width="none"
+                                             data-height="none"
+                                             data-whitespace="nowrap"
+                                             data-verticalalign="middle"
+                                             data-type="column" 
+                                             data-responsive_offset="on" 
+                                             data-responsive="on"
+                                             data-frames='[{"delay":"+100","speed":"800","frame":"0","from":"x:-50px;opacity:0;","to":"o:1;","ease":"power3.inOut"},{"delay":"wait","speed":300,"frame":"999","to":"auto:auto;","ease":"power3.inOut"}]'
+                                             data-columnwidth="42%"
+                                             data-margintop="[0,0,0,0]"
+                                             data-marginright="[0,0,0,0]"
+                                             data-marginbottom="[0,0,0,0]"
+                                             data-marginleft="[0,0,0,0]"
+                                             data-textAlign="['left','left','center','center']"
+                                             data-paddingtop="[0,0,0,0]"
+                                             data-paddingright="[150,0,0,0]"
+                                             data-paddingbottom="[0,0,0,0]"
+                                             data-paddingleft="[255,0,0,0]"
+                                             style="background: linear-gradient(180deg, rgba(255,255,255,1) 0%, rgba(247,247,247,1) 100%);">
+                                            <!-- start subtitle text layer -->
+                                            <div class="tp-caption tp-resizeme bg-very-light-gray text-uppercase border-radius-4px d-inline-block"
+                                                 id="slide-01-layer-03"
+                                                 data-frames='[{"delay":"+800","speed":"500","from":"opacity: 0","to": "opacity: 1"}, {"delay": "wait","speed": 300,"to": "opacity: 0"}]'
+                                                 data-visibility="['on','on','on','on']"
+                                                 data-fontsize="['13','13','13','12']"
+                                                 data-lineheight="['10','10','10','10']"
+                                                 data-fontweight="['700','700','700','700']"
+                                                 data-color="['#232323','#232323','#232323','#232323']"
+                                                 data-textAlign="['left','left','center','center']"
+                                                 data-letterspacing="['0','0','0','0']"
+                                                 data-x="['left','left','left','center']"
+                                                 data-y="['middle','middle','middle','bottom']"
+                                                 data-hoffset="['0','0','0','0']"
+                                                 data-voffset="['0','0','0','0']"
+                                                 data-width="['auto','auto','auto','auto']"
+                                                 data-height="['auto','auto','auto','auto']"
+                                                 data-whitespace="['normal','normal','normal','normal']"
+                                                 data-margintop="[0,0,0,0]"
+                                                 data-marginright="[0,0,0,0]"
+                                                 data-marginbottom="[40,40,30,25]"
+                                                 data-marginleft="[0,0,0,0]"
+                                                 data-paddingtop="[15,15,15,12]"
+                                                 data-paddingright="[15,15,15,12]"
+                                                 data-paddingbottom="[12,12,12,9]"
+                                                 data-paddingleft="[8,8,8,5]"
+                                                 data-responsive_offset="on"
+                                                 data-responsive="on"
+                                                 ><span style="padding: 7px 8px 4px 8px; " class="bg-dark-gray alt-font d-inline me-10px border-radius-3px fs-12 text-white fw-500">IBF</span><span class="d-inline">Program workout khusus muslimah</span></div>
+                                            <!-- end subtitle text layer -->
+                                            <!-- start large text layer -->
+                                            <div class="tp-caption tp-resizeme alt-font"
+                                                 id="slide-01-layer-04"
+                                                 data-frames='[{"delay":"+1000","speed":"2000","frame":"0","from":"x:[100%];z:0;rX:0deg;rY:0;rZ:0;sX:1;sY:1;skX:0;skY:0;","mask":"x:[-100%];y:0px;s:inherit;e:inherit;","to":"o:1;","ease":"Power4.easeInOut"},{"delay":"wait","speed":300,"frame":"999","to":"opacity:0;","ease":"Power3.easeInOut"}]'
+                                                 data-visibility="['on','on','on','on']"
+                                                 data-fontsize="['100','80','78','50']"
+                                                 data-lineheight="['100','80','78','50']"
+                                                 data-fontweight="['600','700', '700','700']"
+                                                 data-color="['#232323','#232323','#232323','#232323']"
+                                                 data-textAlign="['left','left','center','center']"
+                                                 data-letterspacing="['-2.5','-2','-2','-1']"
+                                                 data-x="['left','left','center','center']"
+                                                 data-y="['middle','middle','middle','bottom']"
+                                                 data-hoffset="['0','0','0','0']"
+                                                 data-voffset="['0','0','0','0']"
+                                                 data-width="['auto','auto','100%','100%']"
+                                                 data-height="['auto','auto','auto','auto']"
+                                                 data-whitespace="['normal','normal','normal', 'normal']"
+                                                 data-margintop="[0, 0, 0, 0]"
+                                                 data-marginright="[0, 0, 0, 0]"
+                                                 data-marginbottom="[10, 0, 10, 10]"
+                                                 data-marginleft="[0, 0, 0, 0]"
+                                                 data-responsive_offset="on"
+                                                 data-responsive="on"
+                                                 style="z-index: 999 !important"
+                                                 >Tubuh sehat & bugar bersama IBF<span class="text-base-color">.</span> </div>
+                                            <!-- end large text layer -->
+                                            <!-- start text layer -->
+                                            <div class="tp-caption tp-resizeme d-inline-block"
+                                                 id="slide-01-layer-05"
+                                                 data-frames='[{"delay":"+2000","speed":"1000","from": "opacity: 0","to": "opacity: 1"}, {"delay": "wait","speed": 300,"to": "opacity: 0"}]'
+                                                 data-visibility="['on','on','on','on']"
+                                                 data-fontsize="['17','17','22','16']"
+                                                 data-lineheight="['30','30','30','30']"
+                                                 data-fontweight="['400','400','400','400']"
+                                                 data-color="['#828282','#828282','#828282','#828282']"
+                                                 data-textAlign="['left','left','center','center']"
+                                                 data-letterspacing="['0','0','0','0']"
+                                                 data-x="['left','left','center','center']"
+                                                 data-y="['middle','middle','middle','bottom']"
+                                                 data-hoffset="['0','0','0','0']"
+                                                 data-voffset="['0','0','0','0']"
+                                                 data-width="['auto','auto','80%','90%']"
+                                                 data-height="['auto','auto','auto','auto']"
+                                                 data-whitespace="['normal','normal','normal','normal']"
+                                                 data-margintop="[0, 0, 0, 0]"
+                                                 data-marginright="[0, 0, 0, 0]"
+                                                 data-marginbottom="[50, 50, 40, 30]"
+                                                 data-marginleft="[0, 0, 0, 0]"
+                                                 data-responsive_offset="on"
+                                                 data-responsive="on"
+                                                 >Wujudkan tubuh ideal dengan program IBF Workout yang dirancang khusus untuk muslimah.</div>
+                                            <!-- end text layer -->
+                                            <!-- start button layer -->
+                                            <div>
+                                                <!--  start button layer -->
+                                                <a class="tp-caption rev-btn alt-font bg-base-color text-dark-gray d-inline-block text-uppercase border-radius-4px" 
+                                                   id="slide-01-layer-06" 
+                                                   href="{{ route('register.index') }}"			 
+                                                   data-x="['left','left','left','left']" data-hoffset="['0','0','0','0']" 
+                                                   data-y="['top','top','top','top']" data-voffset="['0','0','0','0']" 
+                                                   data-fontsize="['17','15','15','14']"
+                                                   data-lineheight="['16','20','20','20']"
+                                                   data-width="['auto','auto','auto','auto']"
+                                                   data-letterspacing="['0.5','0.5','0','0']"
+                                                   data-height="none"
+                                                   data-fontweight="['600','700', '700','700']"
+                                                   data-whitespace="normal"
+                                                   data-type="button" 
+                                                   data-responsive_offset="on" 
+                                                   data-responsive="on"
+                                                   data-frames='[{"delay":"+2500","speed":1000,"frame":"0","from":"y:50px;opacity:0;fb:10px;","to":"o:1;fb:0;","ease":"Power3.easeInOut"},{"delay":"wait","speed":600,"frame":"999","to":"auto:auto;fb:0;","ease":"Power3.easeInOut"},{"frame":"hover","speed":"500","ease":"Power1.easeInOut","to":"o:1;rX:0;rY:0;rZ:0;z:0;fb:0;","style":"c:#ffffff;bg:#232323;"}]'
+                                                   data-margintop="[0,0,0,0]"
+                                                   data-marginright="[15,15,15,15]"
+                                                   data-marginbottom="[10,10,10,10]"
+                                                   data-marginleft="[0,0,0,0]"
+                                                   data-textAlign="['center','center','center','center']"
+                                                   data-paddingtop="[19,18,17,15]"
+                                                   data-paddingright="[30,32,32,25]"
+                                                   data-paddingbottom="[16,15,15,11]"
+                                                   data-paddingleft="[30,32,32,25]"
+                                                   >Mulai Sekarang</a>
+                                                <!--  end button layer  -->
+                                                <!--  start button layer  -->
+                                                <a class="tp-caption btn btn-large btn-transparent-dark-gray border border-color-transparent-dark-very-light left-icon d-inline-block border-radius-6px"
+                                                   id="slide-01-layer-07"
+                                                   href="#paket"			 
+                                                   data-x="['left','left','left','left']" data-hoffset="['0','0','0','0']" 
+                                                   data-y="['top','top','top','top']" data-voffset="['0','0','0','0']" 
+                                                   data-fontsize="['17','15','15','14']"
+                                                   data-lineheight="['20','20','20','20']"
+                                                   data-width="['auto','auto','auto','auto']"
+                                                   data-letterspacing="['0.7','0.7','0','0']"
+                                                   data-height="none"
+                                                   data-fontweight="['500','700', '700','700']"
+                                                   data-whitespace="normal"
+                                                   data-type="button" 
+                                                   data-responsive_offset="on" 
+                                                   data-responsive="on"
+                                                   data-frames='[{"delay":"3000","speed":1000,"frame":"0","from":"y:50px;opacity:0;fb:10px;","to":"o:1;fb:0;","ease":"Power3.easeInOut"},{"delay":"wait","speed":600,"frame":"999","to":"auto:auto;fb:0;","ease":"Power3.easeInOut"},{"frame":"hover","speed":"500","ease":"Power1.easeInOut","to":"o:1;rX:0;rY:0;rZ:0;z:0;fb:0;","style":"c:#ffffff;bg:#232323;"}]'
+                                                   data-margintop="[0,0,0,0]"
+                                                   data-marginright="[0,0,0,0]"
+                                                   data-marginbottom="[0,0,0,0]"
+                                                   data-marginleft="[0,0,0,0]"
+                                                   data-textAlign="['center','center','center','center']"
+                                                   data-paddingtop="[14,14,14,11]"
+                                                   data-paddingright="[30,28,28,22]"
+                                                   data-paddingbottom="[12,12,12,9]"
+                                                   data-paddingleft="[30,28,28,22]"
+                                                   ><i class="bi bi-grid align-middle" style="font-size:22px; line-height: 14px;"></i>Lihat Program</a>
+                                                <!-- end button layer -->
+                                            </div>
+                                        </div>
+                                        <!-- start background large text layer -->
+                                        <div class="tp-caption tp-resizeme alt-font text-uppercase background-text"
+                                             id="slide-01-layer-08"
+                                             data-frames='[{"delay":"+3500","speed": 3000,"frame":"0","from":"rZ:-90,y:50px;opacity:0;fb:10px;","to":"rZ:-90,o:1;fb:0;","ease":"Power3.easeInOut"},{"delay":"wait","speed":600,"frame":"999","to":"auto:auto;fb:0;","ease":"Power3.easeInOut"}]'
+                                             data-visibility="['on','off','off','off']"
+                                             data-fontsize="['320','150','160','120']"
+                                             data-lineheight="['100','160','160','120']"
+                                             data-fontweight="['700','700', '700','700']"
+                                             data-color="['#ffffff','#ffffff','#ffffff','#ffffff']"
+                                             data-textAlign="['left','left','center','center']"
+                                             data-letterspacing="['-3.5','-8','-8','-6']"
+                                             data-x="['left','left','center','center']"
+                                             data-y="['middle','middle','middle','bottom']"
+                                             data-hoffset="['-460','0','0','0']"
+                                             data-voffset="['0','0','0','0']"
+                                             data-width="['auto','500','100%','100%']"
+                                             data-height="['auto','auto','auto','auto']"
+                                             data-whitespace="['nowrap', 'normal', 'normal', 'normal']"
+                                             data-margintop="[0, 0, 0, 0]"
+                                             data-marginright="[0, 0, 0, 0]"
+                                             data-marginbottom="[10, 0, 0, 0]"
+                                             data-marginleft="[0, 0, 0, 0]"
+                                             data-responsive_offset="on"
+                                             data-responsive="on"
+                                             style="text-shadow: 0px 0px 35px rgba(0,0,0,0.05); z-index: 1 !important">Workout</div>
+                                        <!-- end background large text layer -->
+                                        <!-- end colum -->
+                                        <div class="tp-caption right-col" 
+                                             id="slide-01-layer-09" 
+                                             data-x="['left','left','left','left']" data-hoffset="['100','100','100','100']" 
+                                             data-y="['top','top','top','top']" data-voffset="['100','100','100','100']" 
+                                             data-fontsize="['20','20','20','20']"
+                                             data-lineheight="['22','22','22','22']"
+                                             data-fontweight="['400','400','400','400']"
+                                             data-letterspacing="['0','0','0','0']"
+                                             data-width="none"
+                                             data-height="none"
+                                             data-whitespace="nowrap"
+
+                                             data-type="column" 
+                                             data-responsive_offset="on" 
+                                             data-responsive="on"
+                                             data-frames='[{"delay":"+0","speed":300,"frame":"0","from":"opacity:0;","to":"o:1;","ease":"Power3.easeInOut"},{"delay":"wait","speed":300,"frame":"999","to":"opacity:0;","ease":"Power3.easeInOut"}]'
+                                             data-columnwidth="58%"
+                                             data-verticalalign="top"
+                                             data-margintop="[0,0,0,0]"
+                                             data-marginright="[0,0,0,0]"
+                                             data-marginbottom="[0,0,0,0]"
+                                             data-marginleft="[0,0,0,0]"
+                                             data-textAlign="['inherit','inherit','inherit','inherit']"
+                                             data-paddingtop="[0,0,0,0]"
+                                             data-paddingright="[0,0,0,0]"
+                                             data-paddingbottom="[0,0,0,0]"
+                                             data-paddingleft="[0,0,0,0]"
+                                             style="width: 100%; height: 100% !important;" ></div>
+                                    </div>
+                                    <!-- end row -->
+                                </div>
+                                <!-- end main row -->
+                                <!-- start arrow text layer -->
+                                <div class="tp-caption rev-btn d-flex justify-content-center align-items-center text-dark-gray btn btn-large bg-base-color btn-slide-right pb-5px text-uppercase" 
+                                     id="slide-01-layer-10"
+                                     data-x="['right','right','center','center']" data-hoffset="['280','200','-40','-40']" 
+                                     data-y="['bottom','bottom','bottom','bottom']" data-voffset="['0','0','0','00']" 
+                                     data-visibility="['on','on','off','off']"
+                                     data-width="['140','100','80','80']"
+                                     data-height="['140','100','80','80']"
+                                     data-whitespace="nowrap"
+                                     data-fontsize="['18','18','16','15']"
+                                     data-fontweight="['700','700','700','700']"
+                                     data-letterspacing="['0','0','0','0']"
+                                     data-lineheight="['20','60','50','55']"
+                                     data-type="button" 
+                                     data-actions='[{"event":"click","action":"jumptoslide","slide":"previous","delay":""}]'
+                                     data-responsive_offset="on" 
+                                     data-responsive="on"
+                                     data-frames='[{"delay":"+4500","speed":1000,"sfxcolor":"#ffffff","sfx_effect":"blockfromright","frame":"0","ease":"Power3.easeInOut"},{"delay":"wait","speed":500,"sfxcolor":"#ffffff","sfx_effect":"blocktoleft","frame":"999","to":"z:0;","ease":"Power2.easeInOut"},{"frame":"hover","speed":"500","ease":"Power1.easeInOut","to":"o:1;rX:0;rY:0;rZ:0;z:0;","style":"c:rgb(255,255,255);bc:rgba(255,255,255,0);"}]'
+                                     data-textAlign="['center','center','center','center']"
+                                     data-basealign="slide"
+                                     style="border: none;"
+                                     >Sebelumnya<span class="bg-black"></span>
+                                </div>
+                                <!-- end arrow icon layer -->
+                                <!-- start arrow icon layer -->
+                                <div class="tp-caption rev-btn d-flex justify-content-center align-items-center text-dark-gray btn btn-large bg-base-color btn-slide-right pb-5px text-uppercase next-btn"
+                                     id="slide-01-layer-11"
+                                     data-x="['right','right','center','center']" data-hoffset="['0','0','40','40']" 
+                                     data-y="['bottom','bottom','bottom','bottom']" data-voffset="['0','0','0','0']" 
+                                     data-visibility="['on','on','off','off']"
+                                     data-width="['285','200','80','80']"
+                                     data-height="['140','100','80','80']"
+                                     data-whitespace="nowrap"
+                                     data-fontsize="['18','18','22','15']"
+                                     data-lineheight="['20','60','50','55']"
+                                     data-fontweight="['700','700','700','700']"
+                                     data-type="button" 
+                                     data-actions='[{"event":"click","action":"jumptoslide","slide":"next","delay":""}]'
+                                     data-responsive_offset="on" 
+                                     data-responsive="on"
+                                     data-frames='[{"delay":"+4000","speed":1000,"sfxcolor":"#ffffff","sfx_effect":"blockfromright","frame":"0","from":"y:50px;opacity:0;","to":"o:1;","ease":"Power4.easeOut"},{"delay":"wait","speed":300,"frame":"999","to":"opacity:0;","ease":"Power3.easeInOut"},{"frame":"hover","speed":"500","ease":"Power1.easeInOut","to":"o:1;rX:0;rY:0;rZ:0;z:0;","style":"c:rgb(255,255,255);bc:rgba(255,255,255,0);"}]'
+                                     data-textAlign="['center','center','center','center']"
+                                     data-basealign="slide"
+                                     style="border: none;"
+                                     >Selanjutnya<span class="bg-black"></span>
+                                </div>
+                                <!-- end arrow icon layer -->
+                            </li>
+                            <!-- Slide tow -->
+                            <li id="rs-gym-and-fitness-02" data-index="rs-gym-and-fitness-02" data-transition="fade" data-slotamount="default" data-hideafterloop="0" data-hideslideonmobile="off"  data-easein="default" data-easeout="default" data-masterspeed="default"  data-rotate="0"  data-fstransition="fade" data-fsmasterspeed="100" data-fsslotamount="2" data-saveperformance="off"  data-title="Slide" data-param1="" data-param2="" data-param3="" data-param4="" data-param5="" data-param6="" data-param7="" data-param8="" data-param9="" data-param10='{"revslider-weather-addon":{"type":"name","name":"Cologne","woeid":"667931","unit":"c"}}' data-description="">
+                                <!-- slide background image -->
+                                <img src="{{ asset('images/ibf/hero-workout-flatlay.png') }}" alt="IBF Workout" data-bgposition="center right" data-bgfit="cover" data-bgrepeat="no-repeat" data-duration="2500" data-ease="Power3.easeInOut" class="rev-slidebg" data-no-retina>
+                                <!-- start main row -->
+                                <div id="rrzm_639" class="rev_row_zone rev_row_zone_middle">
+                                    <!-- start row -->
+                                    <div class="tp-caption row" 
+                                         id="slide-02-layer-01" 
+                                         data-x="['left','left','left','center']" data-hoffset="['0','0','0','0']" 
+                                         data-y="['middle','middle','middle','middle']" data-voffset="['0','0','0','0']" 
+                                         data-width="none"
+                                         data-height="100vh"
+                                         data-type="row" 
+                                         data-columnbreak="2"
+                                         data-responsive_offset="on" 
+                                         data-responsive="off"
+                                         data-frames='[{"delay":"500","speed":"300","frame":"0","from":"opacity:0;","to":"o:1;","ease":"Power3.easeInOut"},{"delay":"wait","speed":300,"frame":"999","to":"opacity:0;","ease":"Power3.easeInOut"}]'
+                                         data-textAlign="['inherit','inherit','inherit','inherit']"
+                                         data-paddingtop="[0,0,0,0]"
+                                         data-paddingright="[0,0,0,0]"
+                                         data-paddingbottom="[0,0,0,0]"
+                                         data-paddingleft="[0,0,0,0]"
+                                         data-margintop="[0,0,0,0]"
+                                         data-marginright="[0,0,0,0]"
+                                         data-marginbottom="[0,0,0,0]"
+                                         data-marginleft="[0,0,0,0]"
+                                         data-basealign="slide"
+                                         style="transform-style: inherit !important;"
+                                         >
+                                        <!-- start colum -->
+                                        <div class="tp-caption d-flex justify-content-center flex-column left-col" 
+                                             id="slide-02-layer-02" 
+                                             data-x="['left','left','left','center']" data-hoffset="['0','0','0','0']" 
+                                             data-y="['middle','middle','middle','middle']" data-voffset="['0','0','0','0']"  
+                                             data-width="none"
+                                             data-height="none"
+                                             data-whitespace="nowrap"
+                                             data-verticalalign="middle"
+                                             data-type="column" 
+                                             data-responsive_offset="on" 
+                                             data-responsive="on"
+                                             data-frames='[{"delay":"+100","speed":"800","frame":"0","from":"x:-50px;opacity:0;","to":"o:1;","ease":"power3.inOut"},{"delay":"wait","speed":300,"frame":"999","to":"auto:auto;","ease":"power3.inOut"}]'
+                                             data-columnwidth="42%"
+                                             data-margintop="[0,0,0,0]"
+                                             data-marginright="[0,0,0,0]"
+                                             data-marginbottom="[0,0,0,0]"
+                                             data-marginleft="[0,0,0,0]"
+                                             data-textAlign="['left','left','center','center']"
+                                             data-paddingtop="[0,0,0,0]"
+                                             data-paddingright="[150,0,0,0]"
+                                             data-paddingbottom="[0,0,0,0]"
+                                             data-paddingleft="[255,0,0,0]"
+                                             style="background: linear-gradient(180deg, rgba(255,255,255,1) 0%, rgba(247,247,247,1) 100%);">
+                                            <!-- start subtitle text layer -->
+                                            <div class="tp-caption tp-resizeme bg-very-light-gray text-uppercase border-radius-4px d-inline-block"
+                                                 id="slide-02-layer-03"
+                                                 data-frames='[{"delay":"+800","speed":"500","from":"opacity: 0","to": "opacity: 1"}, {"delay": "wait","speed": 300,"to": "opacity: 0"}]'
+                                                 data-visibility="['on','on','on','on']"
+                                                 data-fontsize="['13','13','13','12']"
+                                                 data-lineheight="['10','10','10','10']"
+                                                 data-fontweight="['700','700','700','700']"
+                                                 data-color="['#232323','#232323','#232323','#232323']"
+                                                 data-textAlign="['left','left','center','center']"
+                                                 data-letterspacing="['0','0','0','0']"
+                                                 data-x="['left','left','left','center']"
+                                                 data-y="['middle','middle','middle','bottom']"
+                                                 data-hoffset="['0','0','0','0']"
+                                                 data-voffset="['0','0','0','0']"
+                                                 data-width="['auto','auto','auto','auto']"
+                                                 data-height="['auto','auto','auto','auto']"
+                                                 data-whitespace="['normal','normal','normal','normal']"
+                                                 data-margintop="[0,0,0,0]"
+                                                 data-marginright="[0,0,0,0]"
+                                                 data-marginbottom="[40,40,30,25]"
+                                                 data-marginleft="[0,0,0,0]"
+                                                 data-paddingtop="[15,15,15,12]"
+                                                 data-paddingright="[15,15,15,12]"
+                                                 data-paddingbottom="[12,12,12,9]"
+                                                 data-paddingleft="[8,8,8,5]"
+                                                 data-responsive_offset="off"
+                                                 data-responsive="off"
+                                                 ><span style="padding: 7px 8px 4px 8px; " class="bg-dark-gray alt-font d-inline me-10px border-radius-3px fs-12 text-white fw-500">IBF</span><span class="d-inline">Program workout khusus muslimah</span></div>
+                                            <!-- end subtitle text layer -->
+                                            <!-- start large text layer -->
+                                            <div class="tp-caption tp-resizeme alt-font"
+                                                 id="slide-02-layer-04"
+                                                 data-frames='[{"delay":"+1000","speed":"2000","frame":"0","from":"x:[100%];z:0;rX:0deg;rY:0;rZ:0;sX:1;sY:1;skX:0;skY:0;","mask":"x:[-100%];y:0px;s:inherit;e:inherit;","to":"o:1;","ease":"Power4.easeInOut"},{"delay":"wait","speed":300,"frame":"999","to":"opacity:0;","ease":"Power3.easeInOut"}]'
+                                                 data-visibility="['on','on','on','on']"
+                                                 data-fontsize="['100','80','78','50']"
+                                                 data-lineheight="['100','80','78','50']"
+                                                 data-fontweight="['600','700', '700','700']"
+                                                 data-color="['#232323','#232323','#232323','#232323']"
+                                                 data-textAlign="['left','left','center','center']"
+                                                 data-letterspacing="['-2.5','-2','-2','-1']"
+                                                 data-x="['left','left','center','center']"
+                                                 data-y="['middle','middle','middle','bottom']"
+                                                 data-hoffset="['0','0','0','0']"
+                                                 data-voffset="['0','0','0','0']"
+                                                 data-width="['auto','auto','100%','100%']"
+                                                 data-height="['auto','auto','auto','auto']"
+                                                 data-whitespace="['normal','normal','normal', 'normal']"
+                                                 data-margintop="[0, 0, 0, 0]"
+                                                 data-marginright="[0, 0, 0, 0]"
+                                                 data-marginbottom="[10, 0, 10, 10]"
+                                                 data-marginleft="[0, 0, 0, 0]"
+                                                 data-responsive_offset="off"
+                                                 data-responsive="on"
+                                                 style="z-index: 999 !important"
+                                                 >Kesehatan adalah investasi terbaik<span class="text-base-color">.</span> </div>
+                                            <!-- end large text layer -->
+                                            <!-- start text layer -->
+                                            <div class="tp-caption tp-resizeme d-inline-block"
+                                                 id="slide-02-layer-05"
+                                                 data-frames='[{"delay":"+2000","speed":"1000","from": "opacity: 0","to": "opacity: 1"}, {"delay": "wait","speed": 300,"to": "opacity: 0"}]'
+                                                 data-visibility="['on','on','on','on']"
+                                                 data-fontsize="['17','17','22','16']"
+                                                 data-lineheight="['30','30','30','30']"
+                                                 data-fontweight="['400','400','400','400']"
+                                                 data-color="['#828282','#828282','#828282','#828282']"
+                                                 data-textAlign="['left','left','center','center']"
+                                                 data-letterspacing="['0','0','0','0']"
+                                                 data-x="['left','left','center','center']"
+                                                 data-y="['middle','middle','middle','bottom']"
+                                                 data-hoffset="['0','0','0','0']"
+                                                 data-voffset="['0','0','0','0']"
+                                                 data-width="['auto','auto','80%','90%']"
+                                                 data-height="['auto','auto','auto','auto']"
+                                                 data-whitespace="['normal','normal','normal','normal']"
+                                                 data-margintop="[0, 0, 0, 0]"
+                                                 data-marginright="[0, 0, 0, 0]"
+                                                 data-marginbottom="[50, 50, 40, 30]"
+                                                 data-marginleft="[0, 0, 0, 0]"
+                                                 data-responsive_offset="off"
+                                                 data-responsive="on"
+                                                 >Wujudkan tubuh ideal dengan program IBF Workout yang dirancang khusus untuk muslimah.</div>
+                                            <!-- end text layer -->
+                                            <!-- start button layer -->
+                                            <div>
+                                                <!--  start button layer -->
+                                                <a class="tp-caption rev-btn alt-font bg-base-color text-dark-gray d-inline-block text-uppercase border-radius-6px" 
+                                                   id="slide-02-layer-06" 
+                                                   href="{{ route('register.index') }}"			 
+                                                   data-x="['left','left','left','left']" data-hoffset="['0','0','0','0']" 
+                                                   data-y="['top','top','top','top']" data-voffset="['0','0','0','0']" 
+                                                   data-fontsize="['17','15','15','14']"
+                                                   data-lineheight="['16','20','20','20']"
+                                                   data-width="['auto','auto','auto','auto']"
+                                                   data-letterspacing="['0.5','0.5','0','0']"
+                                                   data-height="none"
+                                                   data-fontweight="['600','700', '700','700']"
+                                                   data-whitespace="normal"
+                                                   data-type="button" 
+                                                   data-responsive_offset="off" 
+                                                   data-responsive="off"
+                                                   data-frames='[{"delay":"+2500","speed":1000,"frame":"0","from":"y:50px;opacity:0;fb:10px;","to":"o:1;fb:0;","ease":"Power3.easeInOut"},{"delay":"wait","speed":600,"frame":"999","to":"auto:auto;fb:0;","ease":"Power3.easeInOut"},{"frame":"hover","speed":"500","ease":"Power1.easeInOut","to":"o:1;rX:0;rY:0;rZ:0;z:0;fb:0;","style":"c:#ffffff;bg:#232323;"}]'
+                                                   data-margintop="[0,0,0,0]"
+                                                   data-marginright="[15,15,15,15]"
+                                                   data-marginbottom="[10,10,10,10]"
+                                                   data-marginleft="[0,0,0,0]"
+                                                   data-textAlign="['center','center','center','center']"
+                                                   data-paddingtop="[19,18,17,15]"
+                                                   data-paddingright="[30,32,32,25]"
+                                                   data-paddingbottom="[16,15,15,11]"
+                                                   data-paddingleft="[30,32,32,25]"
+                                                   >Mulai Sekarang</a>
+                                                <!--  end button layer  -->
+                                                <!--  start button layer  -->
+                                                <a class="tp-caption btn btn-large btn-transparent-dark-gray border border-color-transparent-dark-very-light left-icon d-inline-block border-radius-6px"
+                                                   id="slide-02-layer-07"
+                                                   href="#paket"			 
+                                                   data-x="['left','left','left','left']" data-hoffset="['0','0','0','0']" 
+                                                   data-y="['top','top','top','top']" data-voffset="['0','0','0','0']" 
+                                                   data-fontsize="['17','15','15','14']"
+                                                   data-lineheight="['20','20','20','20']"
+                                                   data-width="['auto','auto','auto','auto']"
+                                                   data-letterspacing="['0.7','0.7','0','0']"
+                                                   data-height="none"
+                                                   data-fontweight="['500','700', '700','700']"
+                                                   data-whitespace="normal"
+                                                   data-type="button" 
+                                                   data-responsive_offset="off" 
+                                                   data-responsive="off"
+                                                   data-frames='[{"delay":"3000","speed":1000,"frame":"0","from":"y:50px;opacity:0;fb:0px;","to":"o:1;fb:0;","ease":"Power3.easeInOut"},{"delay":"wait","speed":600,"frame":"999","to":"auto:auto;fb:0;","ease":"Power3.easeInOut"},{"frame":"hover","speed":"500","ease":"Power1.easeInOut","to":"o:1;rX:0;rY:0;rZ:0;z:0;fb:0;","style":"c:#ffffff;bg:#232323;"}]'
+                                                   data-margintop="[0,0,0,0]"
+                                                   data-marginright="[0,0,0,0]"
+                                                   data-marginbottom="[0,0,0,0]"
+                                                   data-marginleft="[0,0,0,0]"
+                                                   data-textAlign="['center','center','center','center']"
+                                                   data-paddingtop="[14,14,14,11]"
+                                                   data-paddingright="[30,28,28,22]"
+                                                   data-paddingbottom="[12,12,12,9]"
+                                                   data-paddingleft="[30,28,28,22]"
+                                                   ><i class="bi bi-grid align-middle" style="font-size:22px; line-height: 14px;"></i>Lihat Program</a>
+                                                <!-- end button layer -->
+                                            </div>
+                                        </div>
+                                        <!-- start background large text layer -->
+                                        <div class="tp-caption tp-resizeme alt-font text-uppercase background-text"
+                                             id="slide-02-layer-08"
+                                             data-frames='[{"delay":"+3500","speed": 3000,"frame":"0","from":"rZ:-90,y:50px;opacity:0;fb:10px;","to":"rZ:-90,o:1;fb:0;","ease":"Power3.easeInOut"},{"delay":"wait","speed":600,"frame":"999","to":"auto:auto;fb:0;","ease":"Power3.easeInOut"}]'
+                                             data-visibility="['on','off','off','off']"
+                                             data-fontsize="['320','150','160','120']"
+                                             data-lineheight="['100','160','160','120']"
+                                             data-fontweight="['700','700', '700','700']"
+                                             data-color="['#ffffff','#ffffff','#ffffff','#ffffff']"
+                                             data-textAlign="['left','left','center','center']"
+                                             data-letterspacing="['-3.5','-8','-8','-6']"
+                                             data-x="['left','left','center','center']"
+                                             data-y="['middle','middle','middle','bottom']"
+                                             data-hoffset="['-460','0','0','0']"
+                                             data-voffset="['0','0','0','0']"
+                                             data-width="['auto','500','100%','100%']"
+                                             data-height="['auto','auto','auto','auto']"
+                                             data-whitespace="['nowrap', 'normal', 'normal', 'normal']"
+                                             data-margintop="[0, 0, 0, 0]"
+                                             data-marginright="[0, 0, 0, 0]"
+                                             data-marginbottom="[10, 0, 0, 0]"
+                                             data-marginleft="[0, 0, 0, 0]"
+                                             data-responsive_offset="off"
+                                             data-responsive="on"
+                                             style="text-shadow: 0px 0px 35px rgba(0,0,0,0.05); z-index: 1 !important">Workout</div>
+                                        <!-- end background large text layer -->
+                                        <!-- end colum -->
+                                        <div class="tp-caption right-col" 
+                                             id="slide-02-layer-09" 
+                                             data-x="['left','left','left','left']" data-hoffset="['100','100','100','100']" 
+                                             data-y="['top','top','top','top']" data-voffset="['100','100','100','100']" 
+                                             data-fontsize="['20','20','20','20']"
+                                             data-lineheight="['22','22','22','22']"
+                                             data-fontweight="['400','400','400','400']"
+                                             data-letterspacing="['0','0','0','0']"
+                                             data-width="none"
+                                             data-height="none"
+                                             data-whitespace="nowrap"
+
+                                             data-type="column" 
+                                             data-responsive_offset="on" 
+                                             data-responsive="off"
+                                             data-frames='[{"delay":"+0","speed":300,"frame":"0","from":"opacity:0;","to":"o:1;","ease":"Power3.easeInOut"},{"delay":"wait","speed":300,"frame":"999","to":"opacity:0;","ease":"Power3.easeInOut"}]'
+                                             data-columnwidth="58%"
+                                             data-verticalalign="top"
+                                             data-margintop="[0,0,0,0]"
+                                             data-marginright="[0,0,0,0]"
+                                             data-marginbottom="[0,0,0,0]"
+                                             data-marginleft="[0,0,0,0]"
+                                             data-textAlign="['inherit','inherit','inherit','inherit']"
+                                             data-paddingtop="[0,0,0,0]"
+                                             data-paddingright="[0,0,0,0]"
+                                             data-paddingbottom="[0,0,0,0]"
+                                             data-paddingleft="[0,0,0,0]"
+                                             style="width: 100%; height: 100% !important;" ></div>
+                                    </div>
+                                    <!-- end row -->
+                                </div>
+                                <!-- end main row -->
+                                <!-- start arrow text layer -->
+                                <div class="tp-caption rev-btn d-flex justify-content-center align-items-center text-dark-gray btn btn-large bg-base-color btn-slide-right pb-5px text-uppercase" 
+                                     id="slide-02-layer-10"
+                                     data-x="['right','right','center','center']" data-hoffset="['280','200','-40','-40']" 
+                                     data-y="['bottom','bottom','bottom','bottom']" data-voffset="['0','0','0','00']" 
+                                     data-visibility="['on','on','off','off']"
+                                     data-width="['140','100','80','80']"
+                                     data-height="['140','100','80','80']"
+                                     data-whitespace="nowrap"
+                                     data-fontsize="['18','18','16','15']"
+                                     data-fontweight="['700','700','700','700']"
+                                     data-letterspacing="['0','0','0','0']"
+                                     data-lineheight="['20','60','50','55']"
+                                     data-type="button" 
+                                     data-actions='[{"event":"click","action":"jumptoslide","slide":"previous","delay":""}]'
+                                     data-responsive_offset="off" 
+                                     data-responsive="off"
+                                     data-frames='[{"delay":"+4500","speed":1000,"sfxcolor":"#ffffff","sfx_effect":"blockfromright","frame":"0","ease":"Power3.easeInOut"},{"delay":"wait","speed":500,"sfxcolor":"#ffffff","sfx_effect":"blocktoleft","frame":"999","to":"z:0;","ease":"Power2.easeInOut"},{"frame":"hover","speed":"500","ease":"Power1.easeInOut","to":"o:1;rX:0;rY:0;rZ:0;z:0;","style":"c:rgb(255,255,255);bc:rgba(255,255,255,0);"}]'
+                                     data-textAlign="['center','center','center','center']"
+                                     data-basealign="slide"
+                                     style="border: none;"
+                                     >Sebelumnya<span class="bg-black"></span>
+                                </div>
+                                <!-- end arrow icon layer -->
+                                <!-- start arrow icon layer -->
+                                <div class="tp-caption rev-btn d-flex justify-content-center align-items-center text-dark-gray btn btn-large bg-base-color btn-slide-right pb-5px text-uppercase next-btn"
+                                     id="slide-02-layer-11"
+                                     data-x="['right','right','center','center']" data-hoffset="['0','0','40','40']" 
+                                     data-y="['bottom','bottom','bottom','bottom']" data-voffset="['0','0','0','0']" 
+                                     data-visibility="['on','on','off','off']"
+                                     data-width="['285','200','80','80']"
+                                     data-height="['140','100','80','80']"
+                                     data-whitespace="nowrap"
+                                     data-fontsize="['18','18','22','15']"
+                                     data-lineheight="['20','60','50','55']"
+                                     data-fontweight="['700','700','700','700']"
+                                     data-type="button" 
+                                     data-actions='[{"event":"click","action":"jumptoslide","slide":"next","delay":""}]'
+                                     data-responsive_offset="off" 
+                                     data-responsive="off"
+                                     data-frames='[{"delay":"+4000","speed":1000,"sfxcolor":"#ffffff","sfx_effect":"blockfromright","frame":"0","from":"y:50px;opacity:0;","to":"o:1;","ease":"Power4.easeOut"},{"delay":"wait","speed":300,"frame":"999","to":"opacity:0;","ease":"Power3.easeInOut"},{"frame":"hover","speed":"500","ease":"Power1.easeInOut","to":"o:1;rX:0;rY:0;rZ:0;z:0;","style":"c:rgb(255,255,255);bc:rgba(255,255,255,0);"}]'
+                                     data-textAlign="['center','center','center','center']"
+                                     data-basealign="slide"
+                                     style="border: none;"
+                                     >Selanjutnya<span class="bg-black"></span>
+                                </div>
+                                <!-- end arrow icon layer -->
+                            </li>
+                            <!-- Slide tow -->
+                            <li id="rs-gym-and-fitness-03" data-index="rs-gym-and-fitness-03" data-transition="fade" data-slotamount="default" data-hideafterloop="0" data-hideslideonmobile="off"  data-easein="default" data-easeout="default" data-masterspeed="default"  data-rotate="0"  data-fstransition="fade" data-fsmasterspeed="100" data-fsslotamount="2" data-saveperformance="off"  data-title="Slide" data-param1="" data-param2="" data-param3="" data-param4="" data-param5="" data-param6="" data-param7="" data-param8="" data-param9="" data-param10='{"revslider-weather-addon":{"type":"name","name":"Cologne","woeid":"667931","unit":"c"}}' data-description="">
+                                <!-- slide background image -->
+                                <img src="{{ asset('images/ibf/hero-workout-flatlay.png') }}" alt="IBF Workout" data-bgposition="center right" data-bgfit="cover" data-bgrepeat="no-repeat" data-duration="2500" data-ease="Power3.easeInOut" class="rev-slidebg" data-no-retina>
+                                <!-- start main row -->
+                                <div id="rrzm_640" class="rev_row_zone rev_row_zone_middle">
+                                    <!-- start row -->
+                                    <div class="tp-caption row" 
+                                         id="slide-03-layer-01" 
+                                         data-x="['left','left','left','center']" data-hoffset="['0','0','0','0']" 
+                                         data-y="['middle','middle','middle','middle']" data-voffset="['0','0','0','0']" 
+                                         data-width="none"
+                                         data-height="100vh"
+                                         data-type="row" 
+                                         data-columnbreak="2"
+                                         data-responsive_offset="on" 
+                                         data-responsive="off"
+                                         data-frames='[{"delay":"500","speed":"300","frame":"0","from":"opacity:0;","to":"o:1;","ease":"Power3.easeInOut"},{"delay":"wait","speed":300,"frame":"999","to":"opacity:0;","ease":"Power3.easeInOut"}]'
+                                         data-textAlign="['inherit','inherit','inherit','inherit']"
+                                         data-paddingtop="[0,0,0,0]"
+                                         data-paddingright="[0,0,0,0]"
+                                         data-paddingbottom="[0,0,0,0]"
+                                         data-paddingleft="[0,0,0,0]"
+                                         data-margintop="[0,0,0,0]"
+                                         data-marginright="[0,0,0,0]"
+                                         data-marginbottom="[0,0,0,0]"
+                                         data-marginleft="[0,0,0,0]"
+                                         data-basealign="slide"
+                                         style="transform-style: inherit !important;"
+                                         >
+                                        <!-- start colum -->
+                                        <div class="tp-caption d-flex justify-content-center flex-column left-col" 
+                                             id="slide-03-layer-02" 
+                                             data-x="['left','left','left','center']" data-hoffset="['0','0','0','0']" 
+                                             data-y="['middle','middle','middle','middle']" data-voffset="['0','0','0','0']"  
+                                             data-width="none"
+                                             data-height="none"
+                                             data-whitespace="nowrap"
+                                             data-verticalalign="middle"
+                                             data-type="column" 
+                                             data-responsive_offset="on" 
+                                             data-responsive="on"
+                                             data-frames='[{"delay":"+100","speed":"800","frame":"0","from":"x:-50px;opacity:0;","to":"o:1;","ease":"power3.inOut"},{"delay":"wait","speed":300,"frame":"999","to":"auto:auto;","ease":"power3.inOut"}]'
+                                             data-columnwidth="42%"
+                                             data-margintop="[0,0,0,0]"
+                                             data-marginright="[0,0,0,0]"
+                                             data-marginbottom="[0,0,0,0]"
+                                             data-marginleft="[0,0,0,0]"
+                                             data-textAlign="['left','left','center','center']"
+                                             data-paddingtop="[0,0,0,0]"
+                                             data-paddingright="[150,0,0,0]"
+                                             data-paddingbottom="[0,0,0,0]"
+                                             data-paddingleft="[255,0,0,0]"
+                                             style="background: linear-gradient(180deg, rgba(255,255,255,1) 0%, rgba(247,247,247,1) 100%);">
+                                            <!-- start subtitle text layer -->
+                                            <div class="tp-caption tp-resizeme bg-very-light-gray text-uppercase border-radius-4px d-inline-block"
+                                                 id="slide-03-layer-03"
+                                                 data-frames='[{"delay":"+800","speed":"500","from":"opacity: 0","to": "opacity: 1"}, {"delay": "wait","speed": 300,"to": "opacity: 0"}]'
+                                                 data-visibility="['on','on','on','on']"
+                                                 data-fontsize="['13','13','13','12']"
+                                                 data-lineheight="['10','10','10','10']"
+                                                 data-fontweight="['700','700','700','700']"
+                                                 data-color="['#232323','#232323','#232323','#232323']"
+                                                 data-textAlign="['left','left','center','center']"
+                                                 data-letterspacing="['0','0','0','0']"
+                                                 data-x="['left','left','left','center']"
+                                                 data-y="['middle','middle','middle','bottom']"
+                                                 data-hoffset="['0','0','0','0']"
+                                                 data-voffset="['0','0','0','0']"
+                                                 data-width="['auto','auto','auto','auto']"
+                                                 data-height="['auto','auto','auto','auto']"
+                                                 data-whitespace="['normal','normal','normal','normal']"
+                                                 data-margintop="[0,0,0,0]"
+                                                 data-marginright="[0,0,0,0]"
+                                                 data-marginbottom="[40,40,30,25]"
+                                                 data-marginleft="[0,0,0,0]"
+                                                 data-paddingtop="[15,15,15,12]"
+                                                 data-paddingright="[15,15,15,12]"
+                                                 data-paddingbottom="[12,12,12,9]"
+                                                 data-paddingleft="[8,8,8,5]"
+                                                 data-responsive_offset="off"
+                                                 data-responsive="off"
+                                                 ><span style="padding: 7px 8px 4px 8px; " class="bg-dark-gray alt-font d-inline me-10px border-radius-3px fs-12 text-white fw-500">IBF</span><span class="d-inline">Program workout khusus muslimah</span></div>
+                                            <!-- end subtitle text layer -->
+                                            <!-- start large text layer -->
+                                            <div class="tp-caption tp-resizeme alt-font"
+                                                 id="slide-03-layer-04"
+                                                 data-frames='[{"delay":"+1000","speed":"2000","frame":"0","from":"x:[100%];z:0;rX:0deg;rY:0;rZ:0;sX:1;sY:1;skX:0;skY:0;","mask":"x:[-100%];y:0px;s:inherit;e:inherit;","to":"o:1;","ease":"Power4.easeInOut"},{"delay":"wait","speed":300,"frame":"999","to":"opacity:0;","ease":"Power3.easeInOut"}]'
+                                                 data-visibility="['on','on','on','on']"
+                                                 data-fontsize="['100','80','78','50']"
+                                                 data-lineheight="['100','80','78','50']"
+                                                 data-fontweight="['600','700', '700','700']"
+                                                 data-color="['#232323','#232323','#232323','#232323']"
+                                                 data-textAlign="['left','left','center','center']"
+                                                 data-letterspacing="['-2.5','-2','-2','-1']"
+                                                 data-x="['left','left','center','center']"
+                                                 data-y="['middle','middle','middle','bottom']"
+                                                 data-hoffset="['0','0','0','0']"
+                                                 data-voffset="['0','0','0','0']"
+                                                 data-width="['auto','auto','100%','100%']"
+                                                 data-height="['auto','auto','auto','auto']"
+                                                 data-whitespace="['normal','normal','normal', 'normal']"
+                                                 data-margintop="[0, 0, 0, 0]"
+                                                 data-marginright="[0, 0, 0, 0]"
+                                                 data-marginbottom="[10, 0, 10, 10]"
+                                                 data-marginleft="[0, 0, 0, 0]"
+                                                 data-responsive_offset="off"
+                                                 data-responsive="on"
+                                                 style="z-index: 999 !important"
+                                                 >Jaga kesehatan tubuh Anda<span class="text-base-color">.</span> </div>
+                                            <!-- end large text layer -->
+                                            <!-- start text layer -->
+                                            <div class="tp-caption tp-resizeme d-inline-block"
+                                                 id="slide-03-layer-05"
+                                                 data-frames='[{"delay":"+2000","speed":"1000","from": "opacity: 0","to": "opacity: 1"}, {"delay": "wait","speed": 300,"to": "opacity: 0"}]'
+                                                 data-visibility="['on','on','on','on']"
+                                                 data-fontsize="['17','17','22','16']"
+                                                 data-lineheight="['30','30','30','30']"
+                                                 data-fontweight="['400','400','400','400']"
+                                                 data-color="['#828282','#828282','#828282','#828282']"
+                                                 data-textAlign="['left','left','center','center']"
+                                                 data-letterspacing="['0','0','0','0']"
+                                                 data-x="['left','left','center','center']"
+                                                 data-y="['middle','middle','middle','bottom']"
+                                                 data-hoffset="['0','0','0','0']"
+                                                 data-voffset="['0','0','0','0']"
+                                                 data-width="['auto','auto','80%','90%']"
+                                                 data-height="['auto','auto','auto','auto']"
+                                                 data-whitespace="['normal','normal','normal','normal']"
+                                                 data-margintop="[0, 0, 0, 0]"
+                                                 data-marginright="[0, 0, 0, 0]"
+                                                 data-marginbottom="[50, 50, 40, 30]"
+                                                 data-marginleft="[0, 0, 0, 0]"
+                                                 data-responsive_offset="off"
+                                                 data-responsive="on"
+                                                 >Wujudkan tubuh ideal dengan program IBF Workout yang dirancang khusus untuk muslimah.</div>
+                                            <!-- end text layer -->
+                                            <!-- start button layer -->
+                                            <div>
+                                                <!--  start button layer -->
+                                                <a class="tp-caption rev-btn alt-font bg-base-color text-dark-gray d-inline-block text-uppercase border-radius-6px" 
+                                                   id="slide-03-layer-06" 
+                                                   href="{{ route('register.index') }}"			 
+                                                   data-x="['left','left','left','left']" data-hoffset="['0','0','0','0']" 
+                                                   data-y="['top','top','top','top']" data-voffset="['0','0','0','0']" 
+                                                   data-fontsize="['17','15','15','14']"
+                                                   data-lineheight="['16','20','20','20']"
+                                                   data-width="['auto','auto','auto','auto']"
+                                                   data-letterspacing="['0.5','0.5','0','0']"
+                                                   data-height="none"
+                                                   data-fontweight="['600','700', '700','700']"
+                                                   data-whitespace="normal"
+                                                   data-type="button" 
+                                                   data-responsive_offset="off" 
+                                                   data-responsive="off"
+                                                   data-frames='[{"delay":"+2500","speed":1000,"frame":"0","from":"y:50px;opacity:0;fb:10px;","to":"o:1;fb:0;","ease":"Power3.easeInOut"},{"delay":"wait","speed":600,"frame":"999","to":"auto:auto;fb:0;","ease":"Power3.easeInOut"},{"frame":"hover","speed":"500","ease":"Power1.easeInOut","to":"o:1;rX:0;rY:0;rZ:0;z:0;fb:0;","style":"c:#ffffff;bg:#232323;"}]'
+                                                   data-margintop="[0,0,0,0]"
+                                                   data-marginright="[15,15,15,15]"
+                                                   data-marginbottom="[10,10,10,10]"
+                                                   data-marginleft="[0,0,0,0]"
+                                                   data-textAlign="['center','center','center','center']"
+                                                   data-paddingtop="[19,18,17,15]"
+                                                   data-paddingright="[30,32,32,25]"
+                                                   data-paddingbottom="[16,15,15,11]"
+                                                   data-paddingleft="[30,32,32,25]"
+                                                   >Mulai Sekarang</a>
+                                                <!--  end button layer  -->
+                                                <!--  start button layer  -->
+                                                <a class="tp-caption btn btn-large btn-transparent-dark-gray border border-color-transparent-dark-very-light left-icon d-inline-block border-radius-6px"
+                                                   id="slide-03-layer-07"
+                                                   href="#paket"			 
+                                                   data-x="['left','left','left','left']" data-hoffset="['0','0','0','0']" 
+                                                   data-y="['top','top','top','top']" data-voffset="['0','0','0','0']" 
+                                                   data-fontsize="['17','15','15','14']"
+                                                   data-lineheight="['20','20','20','20']"
+                                                   data-width="['auto','auto','auto','auto']"
+                                                   data-letterspacing="['0.7','0.7','0','0']"
+                                                   data-height="none"
+                                                   data-fontweight="['500','700', '700','700']"
+                                                   data-whitespace="normal"
+                                                   data-type="button" 
+                                                   data-responsive_offset="off" 
+                                                   data-responsive="off"
+                                                   data-frames='[{"delay":"3000","speed":1000,"frame":"0","from":"y:50px;opacity:0;fb:0px;","to":"o:1;fb:0;","ease":"Power3.easeInOut"},{"delay":"wait","speed":600,"frame":"999","to":"auto:auto;fb:0;","ease":"Power3.easeInOut"},{"frame":"hover","speed":"500","ease":"Power1.easeInOut","to":"o:1;rX:0;rY:0;rZ:0;z:0;fb:0;","style":"c:#ffffff;bg:#232323;"}]'
+                                                   data-margintop="[0,0,0,0]"
+                                                   data-marginright="[0,0,0,0]"
+                                                   data-marginbottom="[0,0,0,0]"
+                                                   data-marginleft="[0,0,0,0]"
+                                                   data-textAlign="['center','center','center','center']"
+                                                   data-paddingtop="[14,14,14,11]"
+                                                   data-paddingright="[30,28,28,22]"
+                                                   data-paddingbottom="[12,12,12,9]"
+                                                   data-paddingleft="[30,28,28,22]"
+                                                   ><i class="bi bi-grid align-middle" style="font-size:22px; line-height: 14px;"></i>Lihat Program</a>
+                                                <!-- end button layer -->
+                                            </div>
+                                        </div>
+                                        <!-- start background large text layer -->
+                                        <div class="tp-caption tp-resizeme alt-font text-uppercase background-text"
+                                             id="slide-03-layer-08"
+                                             data-frames='[{"delay":"+3500","speed": 3000,"frame":"0","from":"rZ:-90,y:50px;opacity:0;fb:10px;","to":"rZ:-90,o:1;fb:0;","ease":"Power3.easeInOut"},{"delay":"wait","speed":600,"frame":"999","to":"auto:auto;fb:0;","ease":"Power3.easeInOut"}]'
+                                             data-visibility="['on','off','off','off']"
+                                             data-fontsize="['320','150','160','120']"
+                                             data-lineheight="['100','160','160','120']"
+                                             data-fontweight="['700','700', '700','700']"
+                                             data-color="['#ffffff','#ffffff','#ffffff','#ffffff']"
+                                             data-textAlign="['left','left','center','center']"
+                                             data-letterspacing="['-3.5','-8','-8','-6']"
+                                             data-x="['left','left','center','center']"
+                                             data-y="['middle','middle','middle','bottom']"
+                                             data-hoffset="['-460','0','0','0']"
+                                             data-voffset="['0','0','0','0']"
+                                             data-width="['auto','500','100%','100%']"
+                                             data-height="['auto','auto','auto','auto']"
+                                             data-whitespace="['nowrap', 'normal', 'normal', 'normal']"
+                                             data-margintop="[0, 0, 0, 0]"
+                                             data-marginright="[0, 0, 0, 0]"
+                                             data-marginbottom="[10, 0, 0, 0]"
+                                             data-marginleft="[0, 0, 0, 0]"
+                                             data-responsive_offset="off"
+                                             data-responsive="on"
+                                             style="text-shadow: 0px 0px 35px rgba(0,0,0,0.05); z-index: 1 !important">Workout</div>
+                                        <!-- end background large text layer -->
+                                        <!-- end colum -->
+                                        <div class="tp-caption right-col" 
+                                             id="slide-03-layer-09" 
+                                             data-x="['left','left','left','left']" data-hoffset="['100','100','100','100']" 
+                                             data-y="['top','top','top','top']" data-voffset="['100','100','100','100']" 
+                                             data-fontsize="['20','20','20','20']"
+                                             data-lineheight="['22','22','22','22']"
+                                             data-fontweight="['400','400','400','400']"
+                                             data-letterspacing="['0','0','0','0']"
+                                             data-width="none"
+                                             data-height="none"
+                                             data-whitespace="nowrap"
+
+                                             data-type="column" 
+                                             data-responsive_offset="on" 
+                                             data-responsive="off"
+                                             data-frames='[{"delay":"+0","speed":300,"frame":"0","from":"opacity:0;","to":"o:1;","ease":"Power3.easeInOut"},{"delay":"wait","speed":300,"frame":"999","to":"opacity:0;","ease":"Power3.easeInOut"}]'
+                                             data-columnwidth="58%"
+                                             data-verticalalign="top"
+                                             data-margintop="[0,0,0,0]"
+                                             data-marginright="[0,0,0,0]"
+                                             data-marginbottom="[0,0,0,0]"
+                                             data-marginleft="[0,0,0,0]"
+                                             data-textAlign="['inherit','inherit','inherit','inherit']"
+                                             data-paddingtop="[0,0,0,0]"
+                                             data-paddingright="[0,0,0,0]"
+                                             data-paddingbottom="[0,0,0,0]"
+                                             data-paddingleft="[0,0,0,0]"
+                                             style="width: 100%; height: 100% !important;" ></div>
+                                    </div>
+                                    <!-- end row -->
+                                </div>
+                                <!-- end main row -->
+                                <!-- start arrow text layer -->
+                                <div class="tp-caption rev-btn d-flex justify-content-center align-items-center text-dark-gray btn btn-large bg-base-color btn-slide-right pb-5px text-uppercase" 
+                                     id="slide-03-layer-10"
+                                     data-x="['right','right','center','center']" data-hoffset="['280','200','-40','-40']" 
+                                     data-y="['bottom','bottom','bottom','bottom']" data-voffset="['0','0','0','00']" 
+                                     data-visibility="['on','on','off','off']"
+                                     data-width="['140','100','80','80']"
+                                     data-height="['140','100','80','80']"
+                                     data-whitespace="nowrap"
+                                     data-fontsize="['18','18','16','15']"
+                                     data-fontweight="['700','700','700','700']"
+                                     data-letterspacing="['0','0','0','0']"
+                                     data-lineheight="['20','60','50','55']"
+                                     data-type="button" 
+                                     data-actions='[{"event":"click","action":"jumptoslide","slide":"previous","delay":""}]'
+                                     data-responsive_offset="off" 
+                                     data-responsive="off"
+                                     data-frames='[{"delay":"+4500","speed":1000,"sfxcolor":"#ffffff","sfx_effect":"blockfromright","frame":"0","ease":"Power3.easeInOut"},{"delay":"wait","speed":500,"sfxcolor":"#ffffff","sfx_effect":"blocktoleft","frame":"999","to":"z:0;","ease":"Power2.easeInOut"},{"frame":"hover","speed":"500","ease":"Power1.easeInOut","to":"o:1;rX:0;rY:0;rZ:0;z:0;","style":"c:rgb(255,255,255);bc:rgba(255,255,255,0);"}]'
+                                     data-textAlign="['center','center','center','center']"
+                                     data-basealign="slide"
+                                     style="border: none;"
+                                     >Sebelumnya<span class="bg-black"></span>
+                                </div>
+                                <!-- end arrow icon layer -->
+                                <!-- start arrow icon layer -->
+                                <div class="tp-caption rev-btn d-flex justify-content-center align-items-center text-dark-gray btn btn-large bg-base-color btn-slide-right pb-5px text-uppercase next-btn"
+                                     id="slide-03-layer-11"
+                                     data-x="['right','right','center','center']" data-hoffset="['0','0','40','40']" 
+                                     data-y="['bottom','bottom','bottom','bottom']" data-voffset="['0','0','0','0']" 
+                                     data-visibility="['on','on','off','off']"
+                                     data-width="['285','200','80','80']"
+                                     data-height="['140','100','80','80']"
+                                     data-whitespace="nowrap"
+                                     data-fontsize="['18','18','22','15']"
+                                     data-lineheight="['20','60','50','55']"
+                                     data-fontweight="['700','700','700','700']"
+                                     data-type="button" 
+                                     data-actions='[{"event":"click","action":"jumptoslide","slide":"next","delay":""}]'
+                                     data-responsive_offset="off" 
+                                     data-responsive="off"
+                                     data-frames='[{"delay":"+4000","speed":1000,"sfxcolor":"#ffffff","sfx_effect":"blockfromright","frame":"0","from":"y:50px;opacity:0;","to":"o:1;","ease":"Power4.easeOut"},{"delay":"wait","speed":300,"frame":"999","to":"opacity:0;","ease":"Power3.easeInOut"},{"frame":"hover","speed":"500","ease":"Power1.easeInOut","to":"o:1;rX:0;rY:0;rZ:0;z:0;","style":"c:rgb(255,255,255);bc:rgba(255,255,255,0);"}]'
+                                     data-textAlign="['center','center','center','center']"
+                                     data-basealign="slide"
+                                     style="border: none;"
+                                     >Selanjutnya<span class="bg-black"></span>
+                                </div>
+                                <!-- end arrow icon layer -->
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </article>
+        </section>
+        <!-- end slider -->  
+
+        @include('front.partials.home-sections')
+@endsection
+
+@push('styles')
+<link rel="stylesheet" type="text/css" href="{{ asset('revolution/css/settings.css') }}">
+        <link rel="stylesheet" type="text/css" href="{{ asset('revolution/css/layers.css') }}">
+        <link rel="stylesheet" type="text/css" href="{{ asset('revolution/css/navigation.css') }}">
+@endpush
+
+@push('scripts')
+<script type="text/javascript">
+            /* https://learn.jquery.com/using-jquery-core/document-ready/ */
+            jQuery(document).ready(function () {
+
+//    let windowHeight = $(window).outerHeight();
+//    $(window).resize(function() {
+//        windowHeight = $(window).outerHeight();
+//    })
+
+                /* initialize the slider based on the Slider's ID attribute from the wrapper above */
+                jQuery('#gym-and-fitness-slider').show().revolution({
+                    sliderType: "standard",
+                    /* options are 'auto', 'fullwidth' or 'fullscreen' */
+                    sliderLayout: 'fullscreen',
+                    /* sets the Slider's default timeline */
+                    delay: 9000,
+                    /* options that disable autoplay */
+                    stopLoop: "off",
+                    stopAfterLoops: 0,
+                    stopAtSlide: 1,
+                    navigation: {
+                        keyboardNavigation: "on",
+                        keyboard_direction: "horizontal",
+                        mouseScrollNavigation: "off",
+                        mouseScrollReverse: "default",
+                        onHoverStop: "off",
+                        touch: {
+                            touchenabled: "on",
+                            touchOnDesktop: "on",
+                            swipe_threshold: 75,
+                            swipe_min_touches: 1,
+                            swipe_direction: "horizontal",
+                            drag_block_vertical: true
+                        },
+                        arrows: {
+
+                            enable: true,
+                            style: 'uranus',
+                            rtl: false,
+                            hide_onleave: false,
+                            hide_onmobile: true,
+                            hide_under: 0,
+                            hide_over: 778,
+                            hide_delay: 200,
+                            hide_delay_mobile: 1200,
+                            left: {
+                                container: 'slider',
+                                h_align: 'left',
+                                v_align: 'center',
+                                h_offset: 10,
+                                v_offset: 10
+                            },
+                            right: {
+                                container: 'slider',
+                                h_align: 'right',
+                                v_align: 'center',
+                                h_offset: 10,
+                                v_offset: 10
+                            }
+
+                        }
+
+                    },
+
+                    responsiveLevels: [1240, 1024, 778, 480],
+                    /* [DESKTOP, LAPTOP, TABLET, SMARTPHONE] */
+                    gridwidth: [1190, 1024, 778, 480],
+                    /* [DESKTOP, LAPTOP, TABLET, SMARTPHONE] */
+                    gridheight: [900, 920, 700, 650],
+                    /* Lazy Load options are "all", "smart", "single" and "none" */
+                    lazyType: "smart",
+                    spinner: "off",
+                    parallax: {
+                        type: "mouse+scroll",
+                        origo: "enterpoint",
+                        speed: 400,
+                        speedbg: 1500,
+                        speedls: 1000,
+                        levels: [5, 10, 15, 20, 25, 30, 35, 40, 60, 46, -10, -15, -20, -25, -30, 55],
+                    }
+                    ,
+                    shadow: 0,
+                    shuffle: "off",
+                    autoHeight: "on",
+                    fullScreenAutoWidth: "on",
+                    fullScreenAlignForce: "on",
+                    fullScreenOffsetContainer: "",
+                    fullScreenOffset: "1px",
+                    disableProgressBar: "on",
+                    hideThumbsOnMobile: "on",
+                    hideSliderAtLimit: 0,
+                    hideCaptionAtLimit: 0,
+                    hideAllCaptionAtLilmit: 0,
+                    debugMode: false,
+                    fallbacks: {
+                        simplifyAll: "off",
+                        nextSlideOnWindowFocus: "off",
+                        disableFocusListener: false,
+                    }
+                }
+                );
+
+                jQuery('#gym-and-fitness-slider').on('revolution.slide.onloaded', function () {
+                    if (window.LbfLoader) {
+                        window.LbfLoader.hide();
+                    }
+                });
+
+                setTimeout(function () {
+                    if (window.LbfLoader) {
+                        window.LbfLoader.hide();
+                    }
+                }, 4000);
+            });
+        </script>
+@endpush
